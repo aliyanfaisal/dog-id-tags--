@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DOG ID Tags – Quick Guide</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    :root {
+      --accent: #667eea;
+      --text: #1d2327;
+    }
+    body { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color: var(--text); margin: 32px; line-height: 1.6; }
+    h1 { font-size: 28px; margin: 0 0 12px; }
+    h2 { font-size: 22px; margin: 28px 0 8px; color: var(--accent); }
+    h3 { font-size: 18px; margin: 20px 0 6px; }
+    ul { margin: 8px 0 16px 20px; }
+    code { background: #f4f6f8; padding: 2px 6px; border-radius: 4px; }
+    .note { background: #f8fafc; border-left: 4px solid var(--accent); padding: 10px 12px; margin: 12px 0; }
+    .small { color: #5f6b7c; font-size: 13px; }
+    @media print { a[href]:after { content: ""; } }
+  </style>
+</head>
+<body>
+  <h1>DOG ID Tags – Quick Guide</h1>
+   
+  <h2>Getting Started</h2>
+  <ol>
+    <li>Install and activate the DOG ID Tags plugin.</li>
+    <li>Go to <strong>Settings → DOG ID Tags</strong>.</li>
+    <li>Under <strong>Page Settings</strong>:
+      <ul>
+        <li>Set <strong>User DOG ID Dashboard Page</strong> to your dashboard page and place <code>[user_dog_id_dashboard]</code> on it.</li>
+        <li>Set <strong>Pet Profile Page</strong> and place <code>[dog_id_profile]</code> on it.</li>
+      </ul>
+    </li>
+    <li>Under <strong>Product Categories</strong>, choose categories that enable DOG ID features.</li>
+    <li>Under <strong>General</strong>, fill <strong>Product Note</strong> shown on DOG ID product pages.</li>
+    <li>Under <strong>Form Appearance</strong>, customize colors, especially <strong>Header Background Color</strong>.</li>
+    <li>Under <strong>QR Code Settings</strong>, pick <strong>QR Code Size</strong> and <strong>QR Code Format</strong>.</li>
+    <li>Place any other shortcodes as needed (see Shortcodes below).</li>
+  </ol>
+
+  <h2>Settings Overview</h2>
+  <h3>Page Settings</h3>
+  <ul>
+    <li><strong>User DOG ID Dashboard Page</strong> (<code>dog_id_user_dashboard_page</code>): Select the page that shows the user’s orders dashboard. Add <code>[user_dog_id_dashboard]</code> on that page.</li>
+    <li><strong>Pet Profile Page</strong> (<code>dog_id_pet_profile_page</code>): Select the page used for public Pet Profile viewing (token-based). Add <code>[dog_id_profile]</code> on that page.</li>
+  </ul>
+  <h3>General</h3>
+  <ul>
+    <li><strong>Product Note</strong> (<code>dog_id_product_note</code>): Text displayed as an info banner on DOG ID product pages.</li>
+    <li>Banner background uses <strong>Header Background Color</strong>.</li>
+  </ul>
+  <h3>Product Categories</h3>
+  <ul>
+    <li><strong>Enabled Categories</strong> (<code>dog_id_enabled_categories</code>): Only orders containing products in these categories appear on the user dashboard and show the form on the thank‑you page.</li>
+  </ul>
+  <h3>Form Appearance</h3>
+  <ul>
+    <li><strong>Form Background Color</strong> (<code>dog_id_form_background_color</code>) – panel background on the customer form.</li>
+    <li><strong>Form Text Color</strong> (<code>dog_id_form_text_color</code>) – general text color within the form.</li>
+    <li><strong>Button Color</strong> (<code>dog_id_form_button_color</code>) and <strong>Button Text Color</strong> (<code>dog_id_form_button_text_color</code>).</li>
+    <li><strong>Header Background Color</strong> (<code>dog_id_header_bg_color</code>) – used by product note banner and section headers.</li>
+    <li><strong>Custom CSS</strong> (<code>dog_id_form_custom_css</code>) – additional CSS applied to the customer form.</li>
+  </ul>
+  <h3>QR Code Settings</h3>
+  <ul>
+    <li><strong>QR Code Size</strong> (<code>dog_id_qr_code_size</code>): Pixel size used when generating the QR image.</li>
+    <li><strong>QR Code Format</strong> (<code>dog_id_qr_code_format</code>): <code>png</code> or <code>svg</code>; affects the generated image and download format.</li>
+  </ul>
+
+  <h2>Order Received Page Form</h2>
+  <p>Displayed after checkout, tied to the current order. Fields are saved into the profile’s Owner and Pet tables.</p>
+  <h3>Owner Information</h3>
+  <ul>
+    <li><strong>Full Name *</strong> (<code>owner_name</code>): The owner’s full name used on the public profile.</li>
+    <li><strong>Last Name</strong> (<code>owner_last_name</code>) and <strong>First Name</strong> (<code>owner_first_name</code>): Optional separate fields stored with the profile.</li>
+    <li><strong>Email Address *</strong> (<code>email</code>): Contact email.</li>
+    <li><strong>Street</strong> (<code>owner_street</code>) and <strong>No.</strong> (<code>owner_street_number</code>): Street address lines.</li>
+    <li><strong>City</strong> (<code>owner_city</code>).</li>
+    <li><strong>Phone Numbers</strong> (<code>phone_numbers[]</code>): Add one or more phone numbers.</li>
+    <li><strong>Language</strong> (<code>language</code>): UI language (English, Spanish, French, German).</li>
+    <li><em>Address</em> (<code>address</code>): Optional multiline address field.</li>
+  </ul>
+  <h3>Pet Information</h3>
+  <ul>
+    <li><strong>Pet Name *</strong> (<code>pet_name</code>), <strong>Species *</strong> (<code>species</code>), <strong>Breed</strong> (<code>breed</code>), <strong>Date of Birth</strong> (<code>date_of_birth</code>), <strong>Gender</strong> (<code>gender</code>).</li>
+    <li><strong>Microchip Number</strong> (<code>microchip_number</code>).</li>
+    <li><strong>Special Notes</strong> (<code>special_notes</code>), <strong>Medical Notes</strong> (<code>medical_notes</code>), <strong>In Case of Emergency</strong> (<code>emergency_message</code>).</li>
+    <li><strong>Pet Images</strong> (<code>image_urls[]</code>): Upload multiple images; thumbnails and slider with lightbox on the profile.</li>
+  </ul>
+  <div class="note">Profiles are linked to the order (HPOS‑compatible). Saving updates the existing profile or creates one if none exists.</div>
+
+  <h2>User DOG ID Dashboard</h2>
+  <p>Lists the user’s DOG ID orders filtered by enabled categories. One card per order. If a pet profile exists, the card shows “View Pet Profile”.</p>
+  <ul>
+    <li>Title shows <em>Pet Name — #OrderID</em> when available, otherwise <em>Order #ID</em>.</li>
+    <li>Actions: Update (go to order received view), View Pet Profile (when profile exists), Delete.</li>
+  </ul>
+
+  <h2>Pet Profile Page</h2>
+  <p>Public view of the pet profile, addressable via unique token.</p>
+  <ul>
+    <li>Top image card: slider with thumbnails and a lightbox.</li>
+    <li>Pet Information: name, species, breed, created date.</li>
+    <li>Notes: special, medical, emergency message.</li>
+    <li>Owner Information: name, email, street, no., city, phones, address.</li>
+    <li>QR Code: generated from settings format/size; includes download option.</li>
+  </ul>
+
+  <h2>Shortcodes</h2>
+  <ul>
+    <li><code>[dog_id_profile token="..."|id="..."]</code> – Renders a pet profile by token or ID.</li>
+    <li><code>[dog_id_qr_code profile_id="..." token="..." size="small|medium|large" show_download="true|false"]</code> – Shows a QR for a profile.</li>
+    <li><code>[dog_id_user_profiles]</code> – Lists profiles for the current logged‑in user.</li>
+    <li><code>[user_dog_id_dashboard]</code> – Shows the orders dashboard for the current user.</li>
+    <li><code>[dog_id_form]</code> – Admin/test form rendering short code (internal usage).</li>
+    <li><code>[dog_id_customer_form order_id="..."]</code> – Renders the customer form for a specific order.</li>
+  </ul>
+
+  <h2>QR Code Generation</h2>
+  <ul>
+    <li>Respects <code>dog_id_qr_code_format</code> (<code>png</code> or <code>svg</code>) and <code>dog_id_qr_code_size</code>.</li>
+    <li>Generated and upserted on profile save; frontend can request on demand.</li>
+    <li>Download button on profile and admin pages uses the chosen format.</li>
+  </ul>
+
+  <h2>Compatibility</h2>
+  <ul>
+    <li>HPOS supported via WooCommerce Orders API (<code>wc_get_order</code>, <code>$order->get_meta()</code>).</li>
+    <li>Blocks checkout compatibility declared; standard Woo features respected.</li>
+  </ul>
+
+  <h2>Tips</h2>
+  <ul>
+    <li>Set <em>User DOG ID Dashboard Page</em> and <em>Pet Profile Page</em> first in Settings → DOG ID Tags.</li>
+    <li>Adjust colors under Form Appearance to match your branding.</li>
+    <li>Choose QR <em>SVG</em> for crisp printing; <em>PNG</em> for broader compatibility.</li>
+  </ul>
+
+  </body>
+</html>

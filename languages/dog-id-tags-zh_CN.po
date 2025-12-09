@@ -1,0 +1,195 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: dog-id-tags\n"
+"POT-Creation-Date: 2025-12-05 00:00+0000\n"
+"PO-Revision-Date: 2025-12-05 00:00+0000\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Trae IDE\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Complete Your Pet Profile"
+msgstr "完成您的宠物资料"
+
+msgid "Please provide information about yourself and your pet to complete your DOG ID tag order."
+msgstr "请提供您和宠物的信息以完成 DOG ID 标签订单。"
+
+msgid "Personal Information"
+msgstr "个人信息"
+
+msgid "Full Name *"
+msgstr "全名 *"
+
+msgid "Last Name"
+msgstr "姓"
+
+msgid "First Name"
+msgstr "名"
+
+msgid "Email Address *"
+msgstr "邮箱地址 *"
+
+msgid "Address (Optional)"
+msgstr "地址（可选）"
+
+msgid "Enter your address..."
+msgstr "请输入您的地址..."
+
+msgid "Street"
+msgstr "街道"
+
+msgid "No."
+msgstr "门牌号"
+
+msgid "City"
+msgstr "城市"
+
+msgid "Phone Numbers"
+msgstr "电话号码"
+
+msgid "Phone number"
+msgstr "电话号码"
+
+msgid "Add Phone Number"
+msgstr "添加电话号码"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "English"
+msgstr "英语"
+
+msgid "Spanish"
+msgstr "西班牙语"
+
+msgid "French"
+msgstr "法语"
+
+msgid "German"
+msgstr "德语"
+
+msgid "Dog Profile"
+msgstr "狗狗资料"
+
+msgid "Pet Name *"
+msgstr "宠物名字 *"
+
+msgid "Species *"
+msgstr "物种 *"
+
+msgid "Select Species"
+msgstr "选择物种"
+
+msgid "Dog"
+msgstr "狗"
+
+msgid "Cat"
+msgstr "猫"
+
+msgid "Bird"
+msgstr "鸟"
+
+msgid "Rabbit"
+msgstr "兔"
+
+msgid "Other"
+msgstr "其他"
+
+msgid "Breed"
+msgstr "品种"
+
+msgid "e.g., Golden Retriever"
+msgstr "例如：金毛寻回犬"
+
+msgid "Date of Birth"
+msgstr "出生日期"
+
+msgid "Gender"
+msgstr "性别"
+
+msgid "Select"
+msgstr "选择"
+
+msgid "Male"
+msgstr "雄性"
+
+msgid "Female"
+msgstr "雌性"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Microchip No"
+msgstr "芯片号"
+
+msgid "e.g., 978000001234567"
+msgstr "例如：978000001234567"
+
+msgid "Special Notes"
+msgstr "特别说明"
+
+msgid "Medical Notes"
+msgstr "医疗说明"
+
+msgid "Pet Images"
+msgstr "宠物图片"
+
+msgid "Upload Images"
+msgstr "上传图片"
+
+msgid "In Case of Emergency"
+msgstr "紧急情况"
+
+msgid "Your Message"
+msgstr "您的信息"
+
+msgid "ID Tag Information"
+msgstr "ID 标签信息"
+
+msgid "Unique Token *"
+msgstr "唯一令牌 *"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "Active"
+msgstr "启用"
+
+msgid "Deactivated"
+msgstr "停用"
+
+msgid "Lost"
+msgstr "丢失"
+
+msgid "Replaced"
+msgstr "已更换"
+
+msgid "Creation Date"
+msgstr "创建日期"
+
+msgid "Save Pet Profile"
+msgstr "保存宠物资料"
+
+msgid "Skip for Now"
+msgstr "暂时跳过"
+
+msgid "Saving your pet profile..."
+msgstr "正在保存您的宠物资料..."
+
+msgid "This order contains DOG ID products. Please ensure customer has completed their pet profile information."
+msgstr "此订单包含 DOG ID 产品。请确认客户已完成宠物资料信息。"
+
+msgid "No order ID specified."
+msgstr "未指定订单 ID。"
+
+msgid "Invalid order ID."
+msgstr "无效的订单 ID。"
+
+msgid "Your DOG ID Order is Complete!"
+msgstr "您的 DOG ID 订单已完成！"
+
+msgid "Hello!\n\nYour DOG ID order #%d has been completed.\n\nIf you haven't already, please complete your pet profile information to activate your DOG ID tag.\n\nThank you for choosing our service!"
+msgstr "您好！\n\n您的 DOG ID 订单 #%d 已完成。\n\n如果尚未完成，请完善宠物资料以激活您的 DOG ID 标签。\n\n感谢您的选择！"
+

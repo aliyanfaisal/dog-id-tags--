@@ -1,0 +1,131 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: dog-id-tags\n"
+"POT-Creation-Date: 2025-12-02 00:00+0000\n"
+"PO-Revision-Date: 2025-12-02 00:00+0000\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Trae IDE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Section titles
+msgid "Dog Profile"
+msgstr "HUNDE-PROFIL"
+
+msgid "Animal Information"
+msgstr "Tierinformationen"
+
+msgid "Pet Information"
+msgstr "Tierinformationen"
+
+# Field labels
+msgid "Dog"
+msgstr "Hund"
+
+msgid "Image"
+msgstr "Bild"
+
+msgid "Upload Images"
+msgstr "Bilder hochladen"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Name:"
+msgstr "Name:"
+
+msgid "Pet Name *"
+msgstr "Name *"
+
+msgid "Species *"
+msgstr "Art *"
+
+msgid "Species:"
+msgstr "Art:"
+
+msgid "Date of Birth"
+msgstr "Geburtsdatum"
+
+msgid "Date of Birth:"
+msgstr "Geburtsdatum:"
+
+msgid "Breed"
+msgstr "Rasse"
+
+msgid "Breed:"
+msgstr "Rasse:"
+
+msgid "Gender"
+msgstr "Geschlecht"
+
+msgid "Gender:"
+msgstr "Geschlecht:"
+
+msgid "Microchip No"
+msgstr "Mikrochip-Nr"
+
+msgid "Microchip No:"
+msgstr "Mikrochip-Nr:"
+
+# Select options
+msgid "Select"
+msgstr "Auswählen"
+
+msgid "Male"
+msgstr "Männlich"
+
+msgid "Female"
+msgstr "Weiblich"
+
+msgid "Unknown"
+msgstr "Unbekannt"
+msgid "Last Name"
+msgstr "Name"
+
+msgid "First Name"
+msgstr "Vorname"
+
+msgid "Street"
+msgstr "Strasse"
+
+msgid "No."
+msgstr "Nr."
+
+msgid "City"
+msgstr "Ort"
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "E-mail"
+msgstr "E-Mail"
+
+msgid "Last Name:"
+msgstr "Name:"
+
+msgid "First Name:"
+msgstr "Vorname:"
+
+msgid "Street:"
+msgstr "Strasse:"
+
+msgid "No.:"
+msgstr "Nr.:"
+
+msgid "City:"
+msgstr "Ort:"
+msgid "In Case of Emergency"
+msgstr "Im Notfall"
+
+msgid "Your Message"
+msgstr "Ihre Nachricht"
+msgid "Phone Numbers"
+msgstr "Telefonnummern"
+
+msgid "Add Phone Number"
+msgstr "Telefonnummer hinzufügen"
+
+msgid "Phone number"
+msgstr "Telefonnummer"
